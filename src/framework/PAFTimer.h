@@ -8,17 +8,17 @@
 #include <kernel.h>
 #include <timer.h>
 #include <timer_alarm.h>
-
+#include <atomic>
 
 class Timer {
 public:
-    explicit Timer(int time);
-    [[nodiscard]] bool Check() const;
-    void Stop();
-private:
-    signed int intimer = 0;
-    bool flag = false;
+  explicit Timer(int time);
+  [[nodiscard]] bool Check() const;
+  void Stop();
 
+private:
+  signed int intimer = 0;
+  std::atomic<bool> flag = false;
 };
 
-#endif //PS2APP_PAFTIMER_H
+#endif // PS2APP_PAFTIMER_H

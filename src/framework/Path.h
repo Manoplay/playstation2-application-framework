@@ -10,30 +10,31 @@
 
 class Path {
 public:
-    Path(const std::string& realPath);
-    void SetDrive(std::string newDrive);
-    /// Changes directory using standard / notation.
-    void CD(const std::string& path);
-    void SetFolders(std::vector<std::string> folders);
-    void SetFilename(std::string);
-    void SetFilenameAndExtension(const std::string&);
-    void SetExtension(std::string);
-    /// This method changes host: to cdrom: and it can be called anytime to fix paths in production environment. It does nothing if DEBUG is defined
-    void SwitchToValidRoot() {
+  Path(const std::string &realPath);
+  void SetDrive(std::string newDrive);
+  /// Changes directory using standard / notation.
+  void CD(const std::string &path);
+  void SetFolders(std::vector<std::string> folders);
+  void SetFilename(std::string);
+  void SetFilenameAndExtension(const std::string &);
+  void SetExtension(std::string);
+  /// This method changes host: to cdrom: and it can be called anytime to fix
+  /// paths in the production environment. It does nothing if DEBUG is defined
+  void SwitchToValidRoot() {
 #ifdef DEBUG
-        return;
+    return;
 #else
-        switchToHost();
+    switchToCdrom();
 #endif
-    }
-    std::string GeneratePath();
+  }
+  std::string GeneratePath() const;
+
 private:
-    std::string drive;
-    std::vector<std::string> folders;
-    std::string fileName;
-    void switchToHost();
-    std::string extension;
+  std::string drive;
+  std::vector<std::string> folders;
+  std::string fileName;
+  void switchToCdrom();
+  std::string extension;
 };
 
-
-#endif //PS2APP_PATH_H
+#endif // PS2APP_PATH_H

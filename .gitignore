@@ -2,3 +2,6 @@
 *.a
 *.o
 *.irx
+.vscode
+.cache
+bin

@@ -5,21 +5,20 @@
 #ifndef PS2APP_SCREEN_H
 #define PS2APP_SCREEN_H
 
-#include "Renderable.h"
 #include "Color.h"
+#include "Renderable.h"
+#include <vector>
 
-class Screen: public Renderable {
+class Screen : public Renderable {
 public:
-    virtual void PreUpdate() = 0;
-    virtual void Update() = 0;
-    void Render(GSGLOBAL* gsGlobal) override;
-    [[nodiscard]] unsigned long GetBackgroundColor() const;
-    // void SetRenderableCount(int newCount);
+  virtual void PreUpdate() = 0;
+  virtual void Update() = 0;
+  void Render(GSGLOBAL *gsGlobal) override;
+  [[nodiscard]] unsigned long GetBackgroundColor() const;
 
 protected:
-    // int renderableCount = 0;
-    std::vector<Renderable*> Renderables = {};
-    unsigned long bkColor = Colors::White;
+  std::vector<Renderable *> Renderables = {};
+  unsigned long bkColor = Colors::White;
 };
 
-#endif //PS2APP_SCREEN_H
+#endif // PS2APP_SCREEN_H

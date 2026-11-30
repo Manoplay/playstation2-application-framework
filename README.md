@@ -21,7 +21,7 @@ The framework currently includes:
 * Debug console (work in progress)
 
 ## The Screen
-Within this framework, you instantiate a `ScreenManager` in your `main()` function, switch to a subclass of the `Screen` class, and then call the manager's `main` method. To create a screen, subclass `Screen` and override its constructor to add your `Renderable` objects. You have direct access to the `Renderable* renderables` field, along with the convenience method `SetRenderableCount(int)`, which allocates memory for your renderables.
+Within this framework, you instantiate a `ScreenManager` in your `main()` function, switch to a subclass of the `Screen` class, and then call the manager's `main` method. To create a screen, subclass `Screen` and override its constructor to add your `Renderable` objects.
 
 ## The Renderables
 A `Renderable` is any object that can be drawn on screen. The `Screen` class itself is a renderable, since it includes an internal `Render()` method that is invoked by the `ScreenManager`. You can create a custom renderable by subclassing `Renderable` and overriding the `Render(GSGLOBAL*)` method. The framework provides several basic renderables:
@@ -43,7 +43,7 @@ from the project root.
 ## Samples
 
 ### DVD Screensaver
-This sample displays a bouncing PAF text that moves across the screen and changes direction whenever it reaches a corner.
+This sample displays a bouncing PAF logo that moves across the screen and changes direction whenever it hits an edge.
 
 ![DVD Screensaver](img/dvd.gif)
 
