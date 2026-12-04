@@ -18,7 +18,7 @@ public:
     Renderables = {&mainMessage, &testPic, &square};
   }
 
-  void Update() override {
+  void Update(float /*dt*/) override {
     if (timer.Check()) {
       timer.Stop();
       mainMessage.SetText("What's up?");

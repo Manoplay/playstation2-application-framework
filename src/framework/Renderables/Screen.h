@@ -12,7 +12,7 @@
 class Screen : public Renderable {
 public:
   virtual void PreUpdate() = 0;
-  virtual void Update() = 0;
+  virtual void Update(float dt) = 0;
   void Render(GSGLOBAL *gsGlobal) override;
   [[nodiscard]] unsigned long GetBackgroundColor() const;
 

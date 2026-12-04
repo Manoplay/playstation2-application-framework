@@ -6,6 +6,7 @@
 #include "Renderables/Color.h"
 #include "System.h"
 #include <dmaKit.h>
+#include <timer.h>
 
 ScreenManager::ScreenManager() {
   System::Shared()->AddResource(this);
@@ -45,14 +46,22 @@ ScreenManager::ScreenManager() {
     }
     // TODO: In the future, we should migrate to a structured Error Screen.
   }
+  StartTimerSystemTime();
+  u64 lastTime = GetTimerSystemTime();
+
   while (true) {
+    const u64 now = GetTimerSystemTime();
+    const float dt =
+        static_cast<float>(now - lastTime) / static_cast<float>(kBUSCLK);
+    lastTime = now;
+
     currentScreen->PreUpdate();
     gsKit_clear(gsGlobal, currentScreen->GetBackgroundColor());
     currentScreen->Render(gsGlobal);
     gsKit_queue_exec(gsGlobal);
     gsKit_sync_flip(gsGlobal);
     gsKit_TexManager_nextFrame(gsGlobal);
-    currentScreen->Update();
+    currentScreen->Update(dt);
   }
 }
 
