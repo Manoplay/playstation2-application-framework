@@ -11,7 +11,7 @@
 /// Various useful functions for manipulating strings
 namespace Strings {
 std::string Join(std::vector<std::string> elements,
-                 const std::string delimiter);
+                 const std::string& delimiter);
 }
 
 #endif // PS2APP_STRINGS_H

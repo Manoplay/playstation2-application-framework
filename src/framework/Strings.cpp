@@ -6,7 +6,7 @@
 
 namespace Strings {
 std::string Join(std::vector<std::string> elements,
-                 const std::string delimiter) {
+                 const std::string& delimiter) {
   std::ostringstream os;
 
   for (int i = 0; i < elements.size() - 1; i++) {

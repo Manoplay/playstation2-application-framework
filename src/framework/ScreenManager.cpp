@@ -67,7 +67,7 @@ ScreenManager::ScreenManager() {
 
 void ScreenManager::SwitchScreen(Screen *screen) { currentScreen = screen; }
 
-GSGLOBAL *ScreenManager::GetGSGLobal() { return gsGlobal; }
+GSGLOBAL *ScreenManager::GetGSGLobal() const { return gsGlobal; }
 
 FontM ScreenManager::EmitFontMRenderable(const char *text, int x, int y) {
   return {gsFontM, x, y, text};

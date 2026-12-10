@@ -141,7 +141,7 @@ void Texture::Close() {
 void Texture::SetAlpha(float a) { this->alpha = a; }
 
 Texture::~Texture() {
-  Close();
+  Texture::Close();
   unregisterResource();
 }
 

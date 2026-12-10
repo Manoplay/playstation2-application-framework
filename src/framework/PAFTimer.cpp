@@ -6,7 +6,8 @@
 
 static unsigned long timer_callback(int id, unsigned long scheduled_time, unsigned long actual_time, void *arg, void *pc_value);
 
-Timer::Timer(int time) {
+Timer::Timer(const int time) {
+    flag = false;
     intimer = SetTimerAlarm(MSec2TimerBusClock(time), reinterpret_cast<timer_alarm_handler_t>(&timer_callback), &flag);
 }
 
@@ -19,8 +20,8 @@ void Timer::Stop() {
     ReleaseTimerAlarm(intimer);
 }
 
-unsigned long timer_callback(int id, unsigned long scheduled_time, unsigned long actual_time, void *arg, void *pc_value) {
-    *(bool*)arg = true;
+static unsigned long timer_callback(const int id, unsigned long, unsigned long, void *arg, void *) {
+    *static_cast<bool *>(arg) = true;
     ReleaseTimerAlarm(id);
     return 0;
 }

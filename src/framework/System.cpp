@@ -7,7 +7,7 @@
 #include <libpwroff.h>
 #include <loadfile.h>
 #include <sifrpc.h>
-#include <stdio.h>
+#include <cstdio>
 
 System *System::instance = nullptr;
 
@@ -20,14 +20,13 @@ System *System::Shared() {
 
 void System::Shutdown() {
   SifInitRpc(0);
-  int result;
   SifLoadFileInit();
-  if ((result = SifLoadModule("host:poweroff.irx", 0, nullptr)) < 0) {
+  if (int result; (result = SifLoadModule("host:poweroff.irx", 0, nullptr)) < 0) {
     printf("Could not load \"host:poweroff.irx\": %d\n", result);
     return;
   }
   poweroffInit();
-  for (auto &closeable : instance->closeables) {
+  for (const auto &closeable : instance->closeables) {
     closeable->Close();
   }
   poweroffShutdown();

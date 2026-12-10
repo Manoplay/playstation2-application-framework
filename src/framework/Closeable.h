@@ -7,6 +7,8 @@
 
 class Closeable {
 public:
+    virtual ~Closeable() = default;
+
     virtual void Close() = 0;
 };
 

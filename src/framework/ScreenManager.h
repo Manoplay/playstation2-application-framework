@@ -20,7 +20,7 @@ public:
   void SwitchScreen(Screen *screen);
 
   [[noreturn]] void Main();
-  GSGLOBAL *GetGSGLobal();
+  [[nodiscard]] GSGLOBAL *GetGSGLobal() const;
   FontM EmitFontMRenderable(const char *text, int x, int y);
   FontM EmitFontMRenderable(const std::string &text, int x, int y) {
     return EmitFontMRenderable(text.c_str(), x, y);
