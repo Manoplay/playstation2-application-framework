@@ -8,6 +8,8 @@
 #include <dmaKit.h>
 #include <timer.h>
 
+#include "Screens/ErrorScreen.h"
+
 ScreenManager::ScreenManager() {
   System::Shared()->AddResource(this);
 
@@ -39,12 +41,7 @@ ScreenManager::ScreenManager() {
 
 [[noreturn]] void ScreenManager::Main() {
   if (currentScreen == nullptr) {
-    while (true) {
-      gsKit_clear(gsGlobal, Colors::Red);
-      gsKit_queue_exec(gsGlobal);
-      gsKit_sync_flip(gsGlobal);
-    }
-    // TODO: In the future, we should migrate to a structured Error Screen.
+    currentScreen = new ErrorScreen(this);
   }
   StartTimerSystemTime();
   u64 lastTime = GetTimerSystemTime();
