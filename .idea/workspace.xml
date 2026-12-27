@@ -1,0 +1,436 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AgentSessionsTreeProjectOrder"><![CDATA[{}]]></component>
+  <component name="AirSandboxBuildReloadHold">{}</component>
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="BackendCodeEditorMiscSettings">
+    <option name="/Default/Housekeeping/FeatureSuggestion/FeatureSuggestionManager/DisabledSuggesters/=SwitchToGoToActionSuggester/@EntryIndexedValue" value="true" type="bool" />
+    <option name="/Default/Housekeeping/GlobalSettingsUpgraded/IsUpgraded/@EntryValue" value="true" type="bool" />
+    <option name="/Default/Housekeeping/RefactoringsMru/RenameRefactoring/DoQuickRename/@EntryValue" value="true" type="bool" />
+    <option name="/Default/RiderDebugger/RiderRestoreDecompile/RestoreDecompileSetting/@EntryValue" value="false" type="bool" />
+  </component>
+  <component name="BackgroundAgentGlobalSettings">
+    <option name="selectedModelId" value="auto" />
+  </component>
+  <component name="CMakePresetLoader"><![CDATA[{
+  "useNewFormat": true
+}]]></component>
+  <component name="CMakeProjectFlavorService">
+    <option name="flavorId" value="CMakePlainProjectFlavor" />
+  </component>
+  <component name="CMakeReloadState">
+    <option name="reloaded" value="true" />
+  </component>
+  <component name="CMakeRunConfigurationManager">
+    <generated>
+      <config projectName="paf" targetName="debug_dvdscreensaver" />
+      <config projectName="paf" targetName="dvdscreensaver" />
+      <config projectName="paf" targetName="Makefile" />
+      <config projectName="paf" targetName="run_dvdscreensaver" />
+      <config projectName="paf" targetName="random_demo" />
+      <config projectName="paf" targetName="paf" />
+      <config projectName="paf" targetName="run_random_demo" />
+      <config projectName="paf" targetName="run_tests" />
+      <config projectName="paf" targetName="debug_random_demo" />
+      <config projectName="paf" targetName="GNUmakefile" />
+      <config projectName="paf" targetName="makefile" />
+      <config projectName="paf" targetName="tests" />
+      <config projectName="paf" targetName="debug_tests" />
+    </generated>
+  </component>
+  <component name="CMakeSettings">
+    <configurations>
+      <configuration PROFILE_NAME="Debug" ENABLED="false" CONFIG_NAME="Debug" />
+      <configuration PROFILE_NAME="ps2-release - ps2-release" ENABLED="true" FROM_PRESET="true" GENERATION_DIR="$PROJECT_DIR$/build/ps2-release" />
+      <configuration PROFILE_NAME="ps2-release" PROFILE_DISPLAY_NAME="PS2 Release" ENABLED="false" FROM_PRESET="true" GENERATION_DIR="$PROJECT_DIR$/build/ps2-release" />
+      <configuration PROFILE_NAME="ps2-debug" PROFILE_DISPLAY_NAME="PS2 Debug" ENABLED="false" FROM_PRESET="true" GENERATION_DIR="$PROJECT_DIR$/build/ps2-debug" />
+      <configuration PROFILE_NAME="ps2-debug - ps2-debug" ENABLED="false" FROM_PRESET="true" GENERATION_DIR="$PROJECT_DIR$/build/ps2-debug" />
+    </configurations>
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="0d3fca99-8d9f-401e-bf99-6988ed42c292" name="Changes" comment="Add ErrorScreen and use it when no screen is set">
+      <change beforePath="$PROJECT_DIR$/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/editor.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/inspectionProfiles/Project_Default.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/markdown.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/ps2app.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/vcs.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Makefile" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/Makefile" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/framework/Makefile" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/samples/Makefile" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/samples/dvdscreensaver/Makefile" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/samples/random_demo/Makefile" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/samples/tests/Makefile" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/samples/tests/main.cpp" beforeDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="ClangdSettings">
+    <option name="formatViaClangd" value="false" />
+  </component>
+  <component name="CopilotPersistence">
+    <persistenceIdMap>
+      <entry key="_/Users/manoplay/CLionProjects/playstation2-application-framework" value="3IS6rDNnWglMI1ju1uePANmzalq" />
+    </persistenceIdMap>
+  </component>
+  <component name="ExecutionTargetManager" SELECTED_TARGET="CMakeBuildProfile:ps2-release - ps2-release" />
+  <component name="ExternalProjectsData">
+    <projectState path="$PROJECT_DIR$">
+      <ProjectState />
+    </projectState>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_BRANCH_BY_REPOSITORY">
+      <map>
+        <entry key="$PROJECT_DIR$" value="master" />
+      </map>
+    </option>
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;Manoplay&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/Manoplay/playstation2-application-framework.git&quot;,
+    &quot;accountId&quot;: &quot;a8469660-369e-4a78-a2b6-1c1939e9fe71&quot;
+  }
+}</component>
+  <component name="HighlightingSettingsPerFile">
+    <setting file="mock://diff.cpp" root0="SKIP_HIGHLIGHTING" />
+    <setting file="mock://diff.h" root0="SKIP_HIGHLIGHTING" />
+  </component>
+  <component name="MacroExpansionManager">
+    <option name="directoryName" value="DYd4ESOH" />
+  </component>
+  <component name="MakefileLocalSettings">
+    <option name="availableProjects">
+      <map>
+        <entry>
+          <key>
+            <ExternalProjectPojo>
+              <option name="name" value="playstation2-application-framework" />
+              <option name="path" value="$PROJECT_DIR$" />
+            </ExternalProjectPojo>
+          </key>
+          <value>
+            <list>
+              <ExternalProjectPojo>
+                <option name="name" value="playstation2-application-framework" />
+                <option name="path" value="$PROJECT_DIR$" />
+              </ExternalProjectPojo>
+            </list>
+          </value>
+        </entry>
+      </map>
+    </option>
+    <option name="projectSyncType">
+      <map>
+        <entry key="$PROJECT_DIR$" value="RE_IMPORT" />
+      </map>
+    </option>
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.435712168835594" />
+      <entry key="MS500" value="2.578049369096357" />
+      <entry key="S2" value="5.893053232513972" />
+      <entry key="S5" value="11.150270106067474" />
+      <entry key="S10" value="16.861278500352423" />
+      <entry key="S30" value="30.827353299325782" />
+      <entry key="S60" value="40.90953059655533" />
+      <entry key="M2" value="52.57206635019982" />
+      <entry key="M5" value="78.1724240005169" />
+      <entry key="M10" value="119.38505262085899" />
+      <entry key="M15" value="150.37774554362687" />
+      <entry key="M30" value="200.62929311173397" />
+      <entry key="H1" value="236.9677509155223" />
+      <entry key="H2" value="258.9558915195703" />
+      <entry key="H4" value="271.0689273765586" />
+      <entry key="D1" value="281.7855574310847" />
+      <entry key="W1" value="283.68216652587984" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="1.58292464340757E-125" />
+      <entry key="S5" value="2.1367390714064775E-50" />
+      <entry key="S10" value="2.4916386949263612E-25" />
+      <entry key="S30" value="1.3078588631448785E-8" />
+      <entry key="S60" value="2.05435165954887E-4" />
+      <entry key="M2" value="0.029738547522108232" />
+      <entry key="M5" value="0.957872827032774" />
+      <entry key="M10" value="3.9361738531339103" />
+      <entry key="M15" value="6.539631168781332" />
+      <entry key="M30" value="11.056438630404191" />
+      <entry key="H1" value="14.46561821643683" />
+      <entry key="H2" value="16.570607954519673" />
+      <entry key="H4" value="17.741688506400255" />
+      <entry key="D1" value="18.78394412680227" />
+      <entry key="W1" value="18.968975891719428" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="1.403217782030923" />
+      <entry key="MS500" value="2.5649886547377383" />
+      <entry key="S2" value="5.884675681465551" />
+      <entry key="S5" value="11.1434888451409" />
+      <entry key="S10" value="16.856007570359335" />
+      <entry key="S30" value="30.82410851445858" />
+      <entry key="S60" value="40.90757349432775" />
+      <entry key="M2" value="52.59989172090868" />
+      <entry key="M5" value="79.12115499233246" />
+      <entry key="M10" value="123.30286247002898" />
+      <entry key="M15" value="156.89710936177886" />
+      <entry key="M30" value="211.66866801743322" />
+      <entry key="H1" value="251.42223261989662" />
+      <entry key="H2" value="275.5201289588921" />
+      <entry key="H4" value="288.80720773295855" />
+      <entry key="D1" value="300.56890049579397" />
+      <entry key="W1" value="302.6510557140559" />
+    </decayedShown>
+  </component>
+  <component name="ProjectApplicationVersion">
+    <option name="ide" value="CLion" />
+    <option name="majorVersion" value="2026" />
+    <option name="minorVersion" value="3.2.1" />
+    <option name="productBranch" value="Classic" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 6,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3IRvkO5qyp4uhMt2VUFb7oH2bQF" />
+  <component name="ProjectSessionTemplates">
+    <option name="panelTemplate">
+      <template>
+        <option name="fusionEnabled" value="false" />
+        <option name="modeId" value="Agent" />
+        <option name="model">
+          <model>
+            <option name="modelType" value="builtin_id" />
+            <option name="modelValue" value="auto" />
+          </model>
+        </option>
+        <option name="targetType" value="BACKGROUND" />
+        <option name="worktreeMode" value="WORKSPACE" />
+      </template>
+    </option>
+    <option name="version" value="1" />
+  </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "CMake Application.dvdscreensaver.executor": "Run",
+    "CidrDebugProfileConversion": "true",
+    "CidrDebugProfileConversion262": "true",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Native Application.all.executor": "Run",
+    "Native Application.install.executor": "Run",
+    "RunOnceActivity.RadMigrateCodeStyle": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.cidr.known.project.marker": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.readMode.enableVisualFormatting": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "SONARLINT_PRECOMMIT_ANALYSIS": "true",
+    "cf.first.check.clang-format": "false",
+    "cidr.known.project.marker": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "copilot.chat.legacySessionMetadata.migrated": "true",
+    "git-widget-placeholder": "master",
+    "last_opened_file_path": "/Users/manoplay/CLionProjects/playstation2-application-framework",
+    "markdown.settings.migrated.v1": "true",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true",
+    "rider.solution.caches.last.open.build": "CL-263.9005.122",
+    "rider.solution.caches.last.open.time": "1798383634282",
+    "settings.editor.selected.configurable": "cidr.DebugProfilesConfigurable",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="RunManager" selected="CMake Application.run_dvdscreensaver">
+    <configuration default="true" type="CLionExternalRunConfiguration" factoryName="Application" REDIRECT_INPUT="false" ELEVATE="false" USE_EXTERNAL_CONSOLE="false" EMULATE_TERMINAL="false" PASS_PARENT_ENVS_2="true">
+      <method v="2">
+        <option name="CLION.EXTERNAL.BUILD" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="debug_dvdscreensaver" type="CMakeRunConfiguration" factoryName="Application" REDIRECT_INPUT="false" ELEVATE="false" USE_EXTERNAL_CONSOLE="false" EMULATE_TERMINAL="false" PASS_PARENT_ENVS_2="true" PROJECT_NAME="paf" TARGET_NAME="debug_dvdscreensaver" CONFIG_NAME="ps2-release - ps2-release">
+      <method v="2">
+        <option name="com.jetbrains.cidr.execution.CidrBuildBeforeRunTaskProvider$BuildBeforeRunTask" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="debug_random_demo" type="CMakeRunConfiguration" factoryName="Application" REDIRECT_INPUT="false" ELEVATE="false" USE_EXTERNAL_CONSOLE="false" EMULATE_TERMINAL="false" PASS_PARENT_ENVS_2="true" PROJECT_NAME="paf" TARGET_NAME="debug_random_demo" CONFIG_NAME="ps2-release - ps2-release">
+      <method v="2">
+        <option name="com.jetbrains.cidr.execution.CidrBuildBeforeRunTaskProvider$BuildBeforeRunTask" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="debug_tests" type="CMakeRunConfiguration" factoryName="Application" REDIRECT_INPUT="false" ELEVATE="false" USE_EXTERNAL_CONSOLE="false" EMULATE_TERMINAL="false" PASS_PARENT_ENVS_2="true" PROJECT_NAME="paf" TARGET_NAME="debug_tests" CONFIG_NAME="ps2-release - ps2-release">
+      <method v="2">
+        <option name="com.jetbrains.cidr.execution.CidrBuildBeforeRunTaskProvider$BuildBeforeRunTask" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="dvdscreensaver" type="CMakeRunConfiguration" factoryName="Application" REDIRECT_INPUT="false" ELEVATE="false" USE_EXTERNAL_CONSOLE="false" EMULATE_TERMINAL="false" PASS_PARENT_ENVS_2="true" PROJECT_NAME="paf" TARGET_NAME="dvdscreensaver" CONFIG_NAME="ps2-release - ps2-release" RUN_TARGET_PROJECT_NAME="paf" RUN_TARGET_NAME="dvdscreensaver">
+      <method v="2">
+        <option name="com.jetbrains.cidr.execution.CidrBuildBeforeRunTaskProvider$BuildBeforeRunTask" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="paf" type="CMakeRunConfiguration" factoryName="Application" REDIRECT_INPUT="false" ELEVATE="false" USE_EXTERNAL_CONSOLE="false" EMULATE_TERMINAL="false" PASS_PARENT_ENVS_2="true" PROJECT_NAME="paf" TARGET_NAME="paf" CONFIG_NAME="ps2-release - ps2-release">
+      <method v="2">
+        <option name="com.jetbrains.cidr.execution.CidrBuildBeforeRunTaskProvider$BuildBeforeRunTask" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="random_demo" type="CMakeRunConfiguration" factoryName="Application" REDIRECT_INPUT="false" ELEVATE="false" USE_EXTERNAL_CONSOLE="false" EMULATE_TERMINAL="false" PASS_PARENT_ENVS_2="true" PROJECT_NAME="paf" TARGET_NAME="random_demo" CONFIG_NAME="ps2-release - ps2-release" RUN_TARGET_PROJECT_NAME="paf" RUN_TARGET_NAME="random_demo">
+      <method v="2">
+        <option name="com.jetbrains.cidr.execution.CidrBuildBeforeRunTaskProvider$BuildBeforeRunTask" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="run_dvdscreensaver" type="CMakeRunConfiguration" factoryName="Application" REDIRECT_INPUT="false" ELEVATE="false" USE_EXTERNAL_CONSOLE="false" EMULATE_TERMINAL="false" PASS_PARENT_ENVS_2="true" PROJECT_NAME="paf" TARGET_NAME="run_dvdscreensaver" CONFIG_NAME="ps2-release - ps2-release">
+      <method v="2">
+        <option name="com.jetbrains.cidr.execution.CidrBuildBeforeRunTaskProvider$BuildBeforeRunTask" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="run_random_demo" type="CMakeRunConfiguration" factoryName="Application" REDIRECT_INPUT="false" ELEVATE="false" USE_EXTERNAL_CONSOLE="false" EMULATE_TERMINAL="false" PASS_PARENT_ENVS_2="true" PROJECT_NAME="paf" TARGET_NAME="run_random_demo" CONFIG_NAME="ps2-release - ps2-release">
+      <method v="2">
+        <option name="com.jetbrains.cidr.execution.CidrBuildBeforeRunTaskProvider$BuildBeforeRunTask" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="run_tests" type="CMakeRunConfiguration" factoryName="Application" REDIRECT_INPUT="false" ELEVATE="false" USE_EXTERNAL_CONSOLE="false" EMULATE_TERMINAL="false" PASS_PARENT_ENVS_2="true" PROJECT_NAME="paf" TARGET_NAME="run_tests" CONFIG_NAME="ps2-release - ps2-release">
+      <method v="2">
+        <option name="com.jetbrains.cidr.execution.CidrBuildBeforeRunTaskProvider$BuildBeforeRunTask" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="tests" type="CMakeRunConfiguration" factoryName="Application" REDIRECT_INPUT="false" ELEVATE="false" USE_EXTERNAL_CONSOLE="false" EMULATE_TERMINAL="false" PASS_PARENT_ENVS_2="true" PROJECT_NAME="paf" TARGET_NAME="tests" CONFIG_NAME="ps2-release - ps2-release" RUN_TARGET_PROJECT_NAME="paf" RUN_TARGET_NAME="tests">
+      <method v="2">
+        <option name="com.jetbrains.cidr.execution.CidrBuildBeforeRunTaskProvider$BuildBeforeRunTask" enabled="true" />
+      </method>
+    </configuration>
+    <list>
+      <item itemvalue="CMake Application.paf" />
+      <item itemvalue="CMake Application.debug_dvdscreensaver" />
+      <item itemvalue="CMake Application.debug_random_demo" />
+      <item itemvalue="CMake Application.debug_tests" />
+      <item itemvalue="CMake Application.run_dvdscreensaver" />
+      <item itemvalue="CMake Application.run_random_demo" />
+      <item itemvalue="CMake Application.run_tests" />
+      <item itemvalue="CMake Application.dvdscreensaver" />
+      <item itemvalue="CMake Application.random_demo" />
+      <item itemvalue="CMake Application.tests" />
+    </list>
+  </component>
+  <component name="SelectedDebugProfileService"><![CDATA[{
+  "profileIdByStamp": [
+    {
+      "first": {
+        "##RUN_CONFIGURATION##": "CMake Application.run_dvdscreensaver",
+        "cmake": "CMakeBuildProfile:ps2-release - ps2-release"
+      },
+      "second": "50417926-c5aa-4f4d-9299-d38dfa50a70b"
+    },
+    {
+      "first": {
+        "##RUN_CONFIGURATION##": "CMake Application.debug_tests",
+        "cmake": "CMakeBuildProfile:ps2-release - ps2-release"
+      },
+      "second": "50417926-c5aa-4f4d-9299-d38dfa50a70b"
+    },
+    {
+      "first": {
+        "##RUN_CONFIGURATION##": "CMake Application.dvdscreensaver",
+        "cmake": "CMakeBuildProfile:ps2-release - ps2-release"
+      },
+      "second": "50417926-c5aa-4f4d-9299-d38dfa50a70b"
+    }
+  ],
+  "modificationCount": 80
+}]]></component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="0d3fca99-8d9f-401e-bf99-6988ed42c292" name="Changes" comment="" />
+      <created>1787740337810</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1787740337810</updated>
+      <workItem from="1787740338815" duration="586000" />
+      <workItem from="1787745083473" duration="884000" />
+      <workItem from="1787996284039" duration="44000" />
+      <workItem from="1788442687390" duration="381000" />
+      <workItem from="1788443080511" duration="313000" />
+      <workItem from="1788443458607" duration="42000" />
+      <workItem from="1789744402380" duration="198000" />
+      <workItem from="1789744622732" duration="363000" />
+      <workItem from="1792949498317" duration="591000" />
+      <workItem from="1793476216683" duration="303000" />
+      <workItem from="1793477168429" duration="451000" />
+      <workItem from="1793527694441" duration="60000" />
+      <workItem from="1793701117066" duration="8000" />
+      <workItem from="1796935526266" duration="83000" />
+      <workItem from="1796935628631" duration="319000" />
+      <workItem from="1796936026440" duration="527000" />
+      <workItem from="1798379616076" duration="65000" />
+      <workItem from="1798379699304" duration="53000" />
+      <workItem from="1798379781041" duration="123000" />
+      <workItem from="1798379955341" duration="3533000" />
+      <workItem from="1798383635236" duration="1761000" />
+    </task>
+    <task id="LOCAL-00001" summary="Better language in README.md, refactor FontM to use std::string instead of const char* for easier manipulation.">
+      <option name="closed" value="true" />
+      <created>1787745962438</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1787745962439</updated>
+    </task>
+    <task id="LOCAL-00002" summary="Refactor code for improved clarity and consistency, including virtual destructor in Closeable, const correctness in Timer and ScreenManager, and enhanced string handling in Strings.">
+      <option name="closed" value="true" />
+      <created>1796936547492</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1796936547492</updated>
+    </task>
+    <task id="LOCAL-00003" summary="Add ErrorScreen and use it when no screen is set">
+      <option name="closed" value="true" />
+      <created>1798381080935</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1798381080935</updated>
+    </task>
+    <option name="localTasksCounter" value="4" />
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="VCPKGProject">
+    <isAutomaticCheckingOnLaunch value="false" />
+    <isAutomaticFoundErrors value="true" />
+    <isAutomaticReloadCMake value="true" />
+    <isAutomaticBootstrapAfterUpdate value="false" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="Better language in README.md, refactor FontM to use std::string instead of const char* for easier manipulation." />
+    <MESSAGE value="Refactor code for improved clarity and consistency, including virtual destructor in Closeable, const correctness in Timer and ScreenManager, and enhanced string handling in Strings." />
+    <MESSAGE value="Add ErrorScreen and use it when no screen is set" />
+    <option name="LAST_COMMIT_MESSAGE" value="Add ErrorScreen and use it when no screen is set" />
+  </component>
+</project>

@@ -1,0 +1,48 @@
+{
+  "version": 3,
+  "cmakeMinimumRequired": {
+    "major": 3,
+    "minor": 23,
+    "patch": 0
+  },
+  "configurePresets": [
+    {
+      "name": "ps2-base",
+      "hidden": true,
+      "binaryDir": "${sourceDir}/build/${presetName}",
+      "installDir": "$env{PS2SDK}/paf",
+      "toolchainFile": "$env{PS2SDK}/ps2dev.cmake",
+      "cacheVariables": {
+        "CMAKE_EXPORT_COMPILE_COMMANDS": "ON",
+        "PAF_BUILD_SAMPLES": "ON",
+        "PAF_INSTALL": "ON"
+      }
+    },
+    {
+      "name": "ps2-release",
+      "displayName": "PS2 Release",
+      "inherits": "ps2-base",
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "Release"
+      }
+    },
+    {
+      "name": "ps2-debug",
+      "displayName": "PS2 Debug",
+      "inherits": "ps2-base",
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "Debug"
+      }
+    }
+  ],
+  "buildPresets": [
+    {
+      "name": "ps2-release",
+      "configurePreset": "ps2-release"
+    },
+    {
+      "name": "ps2-debug",
+      "configurePreset": "ps2-debug"
+    }
+  ]
+}

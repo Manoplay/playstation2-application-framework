@@ -32,13 +32,36 @@ A `Renderable` is any object that can be drawn on screen. The `Screen` class its
 You can instantiate `FontM` and `Texture` through the `ScreenManager`, while `Square` can be created directly.
 
 ## Installation
-PAF installs its headers and libraries under `$(PS2SDK)/paf/include` and `$(PS2SDK)/paf/lib`, respectively.
+PAF uses CMake with the PS2DEV toolchain (`$PS2SDK/ps2dev.cmake`) and requires `PS2DEV`, `PS2SDK`, and `GSKIT` to be set in your environment.
 
-To build and install from source—which is currently the only supported method—download the source code or clone this repository, then run:
+To configure, build, and install into `$PS2SDK/paf`:
 
-    make install
+```sh
+cmake --preset ps2-release
+cmake --build --preset ps2-release
+cmake --install build/ps2-release
+```
 
-from the project root.
+A `ps2-debug` preset is also available. To build without samples, pass `-DPAF_BUILD_SAMPLES=OFF`. To install to a custom directory, pass `--prefix <path>` to `cmake --install`.
+
+### Using PAF in a CMake project
+```cmake
+find_package(paf REQUIRED)
+target_link_libraries(my_app PRIVATE paf::paf)
+```
+Make sure `CMAKE_PREFIX_PATH` includes `$PS2SDK/paf` (or your custom install prefix).
+
+### Running and debugging with PCSX2
+When PCSX2 is installed (for example `/Applications/PCSX2.app` on macOS, or in `PATH`), CMake automatically sets `CMAKE_CROSSCOMPILING_EMULATOR` and generates `run_<sample>` and `debug_<sample>` targets for each sample:
+
+```sh
+cmake --build --preset ps2-debug --target debug_dvdscreensaver
+cmake --build --preset ps2-release --target run_dvdscreensaver
+```
+
+The `debug_*` targets pass `-debugger` to PCSX2 so its built-in debugger opens and breaks at the ELF entry point (enable **Host Filesystem** / `HostFs = true` in PCSX2 settings for samples that load `host:res/...` assets).
+
+> **Note on CLion's Debug button:** official PCSX2 releases do not expose a GDB server/stub, so `mips64r5900el-ps2-elf-gdb` (and CLion's native debugger UI) cannot attach directly to PCSX2. Use the `debug_*` targets (or PCSX2's built-in Qt debugger) instead.
 
 ## Samples
 
